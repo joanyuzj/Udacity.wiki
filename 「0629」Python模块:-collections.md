@@ -8,6 +8,7 @@ Python作为一个“内置电池”的编程语言，标准库里面拥有非�
 * `Counter`: 计数器，主要用来计数
 * `OrderedDict`: 有序字典
 * `defaultdict`: 带有默认值的字典
+ 
 
 ## defaultdict
 我们都知道，在使用Python原生的数据结构dict的时候，如果用` d[key] `这样的方式访问， 当指定的key不存在时，是会抛出KeyError异常的。
